@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+/* Unknown at rule @custom-variantcss(unknownAtRules) from Eslint */
+/* Dark mode theme - ignore problems it's just warn from rule of eslint */
+@custom-variant dark (&:where(.dark, .dark *));
